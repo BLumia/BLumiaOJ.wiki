@@ -17,7 +17,7 @@ If you want to taking part in front-end development, you can just download [usbw
 
 FAQ:
 ===
- # When can i get a stable release?
+ - When can i get a stable release?
 really fast, just like Flash.
- # So What's the Plate ... Number?
+ - So What's the Plate ... Number?
 29 THD 03 
