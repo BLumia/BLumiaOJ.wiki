@@ -1,6 +1,6 @@
 Warning
 =======
-We don't recommand everyone deploy this OJ before it goes stable. It can be bugs everywhere so just don't deploy it in a formal usage. If you just want have a look, check it out at [Demo Site](http://oj.blumia.cn/BLumiaOJ/). But if you really want to deploy it on your server, here is how.
+We don't recommand everyone deploy this OJ before it goes stable. It can be bugs everywhere so just don't deploy it in a formal usage. If you just want have a look, check it out at [Demo Site](http://oj.blumia.cn/). But if you really want to deploy it on your server, here is how.
 
 Fast deploy
 ===========
